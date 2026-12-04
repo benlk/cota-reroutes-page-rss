@@ -176,7 +176,8 @@
             "content_hash": "c0139a89e00905e6546fbe3d56e1ed9ccef6335f9bd0068a2640397324904f4b",
             "id": "1337c318-3d36-4455-b4a6-100cd44fd574",
             "first_seen_at": "2026-11-18T13:54:31Z",
-            "updated_at": "2026-11-18T13:54:31Z"
+            "updated_at": "2026-11-18T13:54:31Z",
+            "removed_at": "2026-12-04T05:53:03Z"
         },
         {
             "category": "reroute",
@@ -186,7 +187,8 @@
             "content_hash": "366ab9ee815a0a5cae2eec221161082b52ef1ff77e47cc41c9c8ce4b3d65c8c6",
             "id": "19fa7153-729b-4788-a043-fb906d370f94",
             "first_seen_at": "2026-11-18T13:54:31Z",
-            "updated_at": "2026-11-18T13:54:31Z"
+            "updated_at": "2026-11-18T13:54:31Z",
+            "removed_at": "2026-12-04T05:53:03Z"
         },
         {
             "category": "reroute",
@@ -196,7 +198,8 @@
             "content_hash": "3b84c0d759b7d01696ebbd1a6e5a9943b6aefd61d7ba45b0c87b22191d4139a3",
             "id": "330287ff-2337-447a-b384-fd5c12d31ca1",
             "first_seen_at": "2026-11-26T15:06:12Z",
-            "updated_at": "2026-11-26T15:06:12Z"
+            "updated_at": "2026-11-26T15:06:12Z",
+            "removed_at": "2026-12-04T05:53:03Z"
         },
         {
             "category": "closure",
@@ -217,6 +220,16 @@
             "id": "5112224c-ab0c-4a71-8091-fb11a8cee9d1",
             "first_seen_at": "2026-11-26T15:06:12Z",
             "updated_at": "2026-11-26T15:06:12Z"
+        },
+        {
+            "category": "reroute",
+            "title": "Dec. 4, 2026: Line 3 Reroute",
+            "html": "<p><a href=\"https://cota.com/reroutes/2026/cota_2026_grove_city_christmas_parade_reroutes.pdf\"><strong>Dec. 4, 2026: Line 3 Reroute</strong></a><br />\nImpacted Line: 3</p>\n<p>Due to the Grove City Christmas Parade, Line 3 will be rerouted on Friday, Dec. 4, beginning at 5 p.m. Buses will detour on Richard Ave. between Columbus St. and Southwest Blvd. until the parade clears. Line 3 riders can catch their bus at nearby open stops located at Richard Ave. &amp; Southwest Blvd. and Columbus St. &amp; Richard Ave.</p>",
+            "source_url": "https://cota.com/reroutes/",
+            "content_hash": "f38ab686fd0aba353c14121085f1f6fd640189268ee5729707f4b3026d952edc",
+            "id": "2d767366-3745-496c-8142-84bdb4413440",
+            "first_seen_at": "2026-12-04T05:53:03Z",
+            "updated_at": "2026-12-04T05:53:03Z"
         }
     ]
 }
