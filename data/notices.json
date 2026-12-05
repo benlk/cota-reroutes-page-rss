@@ -9,7 +9,8 @@
             "content_hash": "90bdc2e4bc786391b324fbf272facebc1b1499bcd195d6a5bbdf6183cc2e844d",
             "id": "44f1222a-32c6-4284-94dc-7c3686e91e52",
             "first_seen_at": "2026-11-12T01:33:08Z",
-            "updated_at": "2026-11-26T15:06:12Z"
+            "updated_at": "2026-11-26T15:06:12Z",
+            "removed_at": "2026-12-05T14:15:41Z"
         },
         {
             "category": "reroute",
@@ -209,7 +210,8 @@
             "content_hash": "4cb6a290cdff39eb939c2c6c7a4807d308d3b3a4d367d6e18758e4abe916faaf",
             "id": "5362129e-8ec6-42e0-b5c1-d32f5449fc12",
             "first_seen_at": "2026-11-26T15:06:12Z",
-            "updated_at": "2026-11-26T15:06:12Z"
+            "updated_at": "2026-11-26T15:06:12Z",
+            "removed_at": "2026-12-05T14:15:41Z"
         },
         {
             "category": "closure",
@@ -230,6 +232,26 @@
             "id": "2d767366-3745-496c-8142-84bdb4413440",
             "first_seen_at": "2026-12-04T05:53:03Z",
             "updated_at": "2026-12-04T05:53:03Z"
+        },
+        {
+            "category": "reroute",
+            "title": "Dec. 5, 2026: Possible Service Delays",
+            "html": "<p><strong>Dec. 5, 2026: Possible Service Delays</strong><br />\nImpacted Lines: All Lines</p>\n<p>Customers may experience delays on Saturday, Dec. 5 as COTA team members gather to honor the life and memory of Operator Paul Copeland. All lines will be in service, but some trips may be canceled. Check the Transit app for real-time information and plan for extra travel time. For support, call 614-228-1776. Customer Care is available Saturday from 8 a.m. to 6 p.m. Thank you for your patience.</p>",
+            "source_url": "https://cota.com/reroutes/",
+            "content_hash": "5b8a7baf63cdc33477dbfa5ad6dfdfda12bd980593ff8a2ea205707eb79d8d13",
+            "id": "ed4757aa-2f06-4b94-b7ed-8627cd10e470",
+            "first_seen_at": "2026-12-05T14:15:41Z",
+            "updated_at": "2026-12-05T14:15:41Z"
+        },
+        {
+            "category": "reroute",
+            "title": "Dec. 5, 2026: Short North Holiday Hop Reroutes",
+            "html": "<p><a href=\"https://cota.com/reroutes/2026/cota_2026_holiday_hop_reroutes.pdf\"><strong>Dec. 5, 2026: Short North Holiday Hop Reroutes</strong></a><br />\nImpacted Lines: 1 (Dublin), 2, 5 &amp; 102</p>\n<p>Due to the Short North Holiday Hop, Lines 1 (Dublin), 2, 5 &amp; 102 will be on reroute from 6 a.m. to 10:30 p.m. High St. will be closed from W. 2nd Ave. to Russell St. Southbound buses will use Summit St. and northbound buses will use 4th St. </p>\n<p>Plan for extra travel time.</p>",
+            "source_url": "https://cota.com/reroutes/",
+            "content_hash": "d50100e0bb004841e16dd3cb232ab802720766976301d144dc65a0140dc8a680",
+            "id": "6242d319-8912-413d-a25f-596257b89a9a",
+            "first_seen_at": "2026-12-05T14:15:41Z",
+            "updated_at": "2026-12-05T14:15:41Z"
         }
     ]
 }
