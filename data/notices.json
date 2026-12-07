@@ -231,7 +231,8 @@
             "content_hash": "f38ab686fd0aba353c14121085f1f6fd640189268ee5729707f4b3026d952edc",
             "id": "2d767366-3745-496c-8142-84bdb4413440",
             "first_seen_at": "2026-12-04T05:53:03Z",
-            "updated_at": "2026-12-04T05:53:03Z"
+            "updated_at": "2026-12-04T05:53:03Z",
+            "removed_at": "2026-12-07T16:55:11Z"
         },
         {
             "category": "reroute",
@@ -241,7 +242,8 @@
             "content_hash": "5b8a7baf63cdc33477dbfa5ad6dfdfda12bd980593ff8a2ea205707eb79d8d13",
             "id": "ed4757aa-2f06-4b94-b7ed-8627cd10e470",
             "first_seen_at": "2026-12-05T14:15:41Z",
-            "updated_at": "2026-12-05T14:15:41Z"
+            "updated_at": "2026-12-05T14:15:41Z",
+            "removed_at": "2026-12-07T16:55:11Z"
         },
         {
             "category": "reroute",
@@ -251,7 +253,8 @@
             "content_hash": "d50100e0bb004841e16dd3cb232ab802720766976301d144dc65a0140dc8a680",
             "id": "6242d319-8912-413d-a25f-596257b89a9a",
             "first_seen_at": "2026-12-05T14:15:41Z",
-            "updated_at": "2026-12-05T14:15:41Z"
+            "updated_at": "2026-12-05T14:15:41Z",
+            "removed_at": "2026-12-07T16:55:11Z"
         }
     ]
 }
