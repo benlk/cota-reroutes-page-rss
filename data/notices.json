@@ -255,6 +255,36 @@
             "first_seen_at": "2026-12-05T14:15:41Z",
             "updated_at": "2026-12-05T14:15:41Z",
             "removed_at": "2026-12-07T16:55:11Z"
+        },
+        {
+            "category": "reroute",
+            "title": "Dec. 5, 2026: Possible Service Delays",
+            "html": "<p><strong>Dec. 5, 2026: Possible Service Delays</strong><br />\nImpacted Lines: All Lines</p>\n<p>Customers may experience delays on Saturday, Dec. 5 as COTA team members gather to honor the life and memory of Operator Paul Copeland. All lines will be in service, but some trips may be canceled. Check the Transit app for real-time information and plan for extra travel time. For support, call 614-228-1776. Customer Care is available Saturday from 8 a.m. to 6 p.m. Thank you for your patience.</p>",
+            "source_url": "https://cota.com/reroutes/",
+            "content_hash": "5b8a7baf63cdc33477dbfa5ad6dfdfda12bd980593ff8a2ea205707eb79d8d13",
+            "id": "04c961ba-8b2c-4ae3-b776-dc1155d807e9",
+            "first_seen_at": "2026-12-09T18:53:05Z",
+            "updated_at": "2026-12-09T18:53:05Z"
+        },
+        {
+            "category": "reroute",
+            "title": "Dec. 5, 2026: Short North Holiday Hop Reroutes",
+            "html": "<p><a href=\"https://cota.com/reroutes/2026/cota_2026_holiday_hop_reroutes.pdf\"><strong>Dec. 5, 2026: Short North Holiday Hop Reroutes</strong></a><br />\nImpacted Lines: 1 (Dublin), 2, 5 &amp; 102</p>\n<p>Due to the Short North Holiday Hop, Lines 1 (Dublin), 2, 5 &amp; 102 will be on reroute from 6 a.m. to 10:30 p.m. High St. will be closed from W. 2nd Ave. to Russell St. Southbound buses will use Summit St. and northbound buses will use 4th St. </p>\n<p>Plan for extra travel time.</p>",
+            "source_url": "https://cota.com/reroutes/",
+            "content_hash": "d50100e0bb004841e16dd3cb232ab802720766976301d144dc65a0140dc8a680",
+            "id": "58c48e4c-1898-4453-90c1-79df92bf687f",
+            "first_seen_at": "2026-12-09T18:53:05Z",
+            "updated_at": "2026-12-09T18:53:05Z"
+        },
+        {
+            "category": "reroute",
+            "title": "Dec. 4, 2026: Line 3 Reroute",
+            "html": "<p><a href=\"https://cota.com/reroutes/2026/cota_2026_grove_city_christmas_parade_reroutes.pdf\"><strong>Dec. 4, 2026: Line 3 Reroute</strong></a><br />\nImpacted Line: 3</p>\n<p>Due to the Grove City Christmas Parade, Line 3 will be rerouted on Friday, Dec. 4, beginning at 5 p.m. Buses will detour on Richard Ave. between Columbus St. and Southwest Blvd. until the parade clears. Line 3 riders can catch their bus at nearby open stops located at Richard Ave. &amp; Southwest Blvd. and Columbus St. &amp; Richard Ave.</p>",
+            "source_url": "https://cota.com/reroutes/",
+            "content_hash": "f38ab686fd0aba353c14121085f1f6fd640189268ee5729707f4b3026d952edc",
+            "id": "1ee357fe-d376-4c5b-8da5-474ad1ce5ec9",
+            "first_seen_at": "2026-12-09T18:53:05Z",
+            "updated_at": "2026-12-09T18:53:05Z"
         }
     ]
 }
